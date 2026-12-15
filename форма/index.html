@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+  <section class="gl-newsletter" aria-labelledby="gl-newsletter-title">
+  <div class="gl-newsletter__card">
+    <img class="gl-newsletter__lily" src="img/logo.png" alt="Логотип Gothic Lily" width="60" height="60">
+    <h2 id="gl-newsletter-title" class="gl-newsletter__title">Подписка на эскизы</h2>
+    <p class="gl-newsletter__desc">
+      Новые эскизы, свободные окна мастеров и памятка по уходу за тату 1–2 раза в неделю.
+    </p>
+
+    <form id="gl-subscribe-form" class="gl-newsletter__form" novalidate>
+      <div class="gl-newsletter__row">
+        <div class="gl-field">
+          <label class="gl-field__label" for="gl-sub-name">Имя</label>
+          <input
+            id="gl-sub-name"
+            name="name"
+            type="text"
+            class="gl-field__input"
+            placeholder="Например, Лилия"
+            minlength="2"
+            maxlength="60"
+            autocomplete="given-name"
+            required
+          >
+          <span class="gl-field__error" id="gl-name-error" aria-live="polite"></span>
+        </div>
+
+        <div class="gl-field">
+          <label class="gl-field__label" for="gl-sub-email">E-mail</label>
+          <input
+            id="gl-sub-email"
+            name="email"
+            type="email"
+            class="gl-field__input"
+            placeholder="name@example.ru"
+            maxlength="120"
+            autocomplete="email"
+            required
+          >
+          <span class="gl-field__error" id="gl-email-error" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <label class="gl-consent" for="gl-sub-consent">
+        <input id="gl-sub-consent" name="consent" type="checkbox" required>
+        <span>Согласен на обработку персональных данных и получение рассылки от «Gothic Lily»</span>
+      </label>
+      <span class="gl-field__error gl-consent__error" id="gl-consent-error" aria-live="polite"></span>
+
+      <button type="submit" id="gl-sub-submit" class="gl-newsletter__btn" disabled>
+        подписаться
+      </button>
+
+      <p id="gl-sub-status" class="gl-newsletter__status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
