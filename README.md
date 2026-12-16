@@ -10,4 +10,6 @@
   <tr><td>3</td><td>Практическая работа №3</td><td><a href="up/tema-3.pdf">открыть</a></td></tr>
   <tr><td>4</td><td>Практическая работа №4</td><td><a href="up/tema-4.pdf">открыть</a></td></tr>
   <tr><td>5</td><td>Практическая работа №5</td><td><a href="up/tema5.pdf">открыть</a></td></tr>
+  <tr><td>5</td><td>Практическая работа №6</td><td><a href="up/tema6.pdf">открыть</a></td></tr>
+  <tr><td>5</td><td>Итоговый отчет</td><td><a href="up/itogovyy-otchet-uo-09-02 (1).pdf">открыть</a></td></tr>
 </table>
