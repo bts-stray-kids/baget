@@ -13,3 +13,21 @@
   <tr><td>5</td><td>Практическая работа №6</td><td><a href="up/tema6.pdf">открыть</a></td></tr>
   <tr><td>5</td><td>Итоговый отчет</td><td><a href="up/itog.pdf">открыть</a></td></tr>
 </table>
+
+## Лабы
+<table border="1" cellpadding="6" cellspacing="0">
+  <tr><th>№</th><th>Работа</th><th>Ссылка</th></tr>
+  <tr><td>1</td><td>Лаба №3</td><td><a href="lab/lab3_sitemap.pdf">открыть</a></td></tr>
+  <tr><td>2</td><td>Лаба №4</td><td><a href="lab/lab_apache.pdf">открыть</a></td></tr>
+  <tr><td>3</td><td>Лаба №5</td><td><a href="lab/lab5.pdf">открыть</a></td></tr>
+  <tr><td>4</td><td>Лаба №6</td><td><a href="lab/lab6_seo.pdf">открыть</a></td></tr>
+</table>
+
+## Практики
+<table border="1" cellpadding="6" cellspacing="0">
+  <tr><th>№</th><th>Работа</th><th>Ссылка</th></tr>
+  <tr><td>1</td><td>Практическая работа №6</td><td><a href="pr/pr6_short-polling.pdf">открыть</a></td></tr>
+  <tr><td>2</td><td>Практическая работа №7</td><td><a href="pr/pr7_long.pdf">открыть</a></td></tr>
+  <tr><td>3</td><td>Практическая работа №8</td><td><a href="pr/pr8_sse.pdf">открыть</a></td></tr>
+  <tr><td>4</td><td>Практическая работа №9</td><td><a href="pr/pr9_ws.pdf">открыть</a></td></tr>
+</table>
