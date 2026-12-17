@@ -21,7 +21,7 @@
   <tr><td>2</td><td>Лаба №4</td><td><a href="lab/lab_apache.pdf">открыть</a></td></tr>
   <tr><td>3</td><td>Лаба №5</td><td><a href="lab/lab5.pdf">открыть</a></td></tr>
   <tr><td>4</td><td>Лаба №6</td><td><a href="lab/lab6_seo.pdf">открыть</a></td></tr>
-  <tr><td>5</td><td>Лаба №7</td><td><a href="lab/lab6_analiz.pdf">открыть</a></td></tr>
+  <tr><td>5</td><td>Лаба №7</td><td><a href="lab/lab7_analiz.pdf">открыть</a></td></tr>
 </table>
 
 ## Практики
