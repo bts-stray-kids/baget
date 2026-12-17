@@ -30,5 +30,5 @@
   <tr><td>2</td><td>Практическая работа №7</td><td><a href="pr/pr7_long.pdf">открыть</a></td></tr>
   <tr><td>3</td><td>Практическая работа №8</td><td><a href="pr/pr8_sse.pdf">открыть</a></td></tr>
   <tr><td>4</td><td>Практическая работа №9</td><td><a href="pr/pr9_ws.pdf">открыть</a></td></tr>
-  <tr><td>5</td><td>Практическая работа №10-11</td><td><a href="pr/pr910-11.pdf">открыть</a></td></tr>
+  <tr><td>5</td><td>Практическая работа №10-11</td><td><a href="pr/pr10-11.pdf">открыть</a></td></tr>
 </table>
