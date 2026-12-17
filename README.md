@@ -21,6 +21,7 @@
   <tr><td>2</td><td>Лаба №4</td><td><a href="lab/lab_apache.pdf">открыть</a></td></tr>
   <tr><td>3</td><td>Лаба №5</td><td><a href="lab/lab5.pdf">открыть</a></td></tr>
   <tr><td>4</td><td>Лаба №6</td><td><a href="lab/lab6_seo.pdf">открыть</a></td></tr>
+  <tr><td>5</td><td>Лаба №7</td><td><a href="lab/lab6_analiz.pdf">открыть</a></td></tr>
 </table>
 
 ## Практики
@@ -31,4 +32,7 @@
   <tr><td>3</td><td>Практическая работа №8</td><td><a href="pr/pr8_sse.pdf">открыть</a></td></tr>
   <tr><td>4</td><td>Практическая работа №9</td><td><a href="pr/pr9_ws.pdf">открыть</a></td></tr>
   <tr><td>5</td><td>Практическая работа №10-11</td><td><a href="pr/pr10-11.pdf">открыть</a></td></tr>
+  <tr><td>6</td><td>Практическая работа №12</td><td><a href="pr/pr12_redirect.pdf">открыть</a></td></tr>
+  <tr><td>7</td><td>Практическая работа №13</td><td><a href="pr/pr13_ssl.pdf">открыть</a></td></tr>
+  <tr><td>8</td><td>Практическая работа №14</td><td><a href="pr/pr14_gold.pdf">открыть</a></td></tr>
 </table>
