@@ -35,4 +35,7 @@
   <tr><td>6</td><td>Практическая работа №12</td><td><a href="pr/pr12_redirect.pdf">открыть</a></td></tr>
   <tr><td>7</td><td>Практическая работа №13</td><td><a href="pr/pr13_ssl.pdf">открыть</a></td></tr>
   <tr><td>8</td><td>Практическая работа №14</td><td><a href="pr/pr14_gold.pdf">открыть</a></td></tr>
+  <tr><td>9</td><td>Практическая работа №15</td><td><a href="pr/pr15_light.pdf">открыть</a></td></tr>
+  <tr><td>10</td><td>Практическая работа №16</td><td><a href="pr/pr16_ankor.pdf">открыть</a></td></tr>
+  <tr><td>11</td><td>Практическая работа №19</td><td><a href="pr/pr19_bd.pdf">открыть</a></td></tr>
 </table>
